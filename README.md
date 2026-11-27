@@ -1,18 +1,56 @@
-# 💫 About Me:
-Experienced Software Engineer focused on high-performance ecosystems and scalable architectures. Specialist in TypeScript across the full stack (Node.js and React), with a deep interest in modern runtimes like Bun and high-efficiency frameworks like ElysiaJS.
+# Hi, I'm Bruno Fukumori
 
+**Senior Full-Stack Software Engineer** based in São Paulo, Brazil (UTC-3), specializing in **TypeScript, Node.js, React, React Native, and Expo**. I build resilient, end-to-end web and mobile systems with a strong focus on clean architecture, strict type safety, and production reliability.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bfukumori/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:brunofukumori@gmail.com) 
+Currently maintaining high-traffic mobile services in React Native/Expo and leading **[tamagolabs](https://tamagolabs.com.br)**, an independent software engineering lab and game studio. **B.Sc. in Software Engineering** graduate (FIAP).
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bfukumori&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=bfukumori&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bfukumori&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## Core Tech Stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+* **Languages & Runtimes:** TypeScript (Strict), JavaScript (ES2024+), Node.js, Bun, SQL
+* **Frontend & Mobile:** React, React Native, Expo, Next.js, Tailwind CSS, Vite
+* **Backend & APIs:** NestJS, Fastify, Elysia, REST, Express, GraphQL
+* **Databases & Storage:** PostgreSQL, SQLite (Offline-First), Drizzle ORM, Redis, Prisma, Cloudflare R2
+* **Cloud, DevOps & QA:** Docker, Kubernetes, GitHub Actions, Cloudflare, Vercel, GCP, AWS, Azure, Biome, Vitest
+
+---
+
+## Templates & Starter Kits
+
+* **[NestJS Scaffold DDD](https://github.com/bfukumori/nestjs-scaffold-ddd) — NestJS DDD & Clean Architecture Template (`TypeScript` · `NestJS` · `DDD` · `Zod` · `Vitest`)**
+  Production-ready backend starter kit structured around Domain-Driven Design and Clean Architecture principles, featuring strict typing, runtime schema validation, and automated unit testing.
+
+* **[Scaffold Expo App](https://github.com/bfukumori/scaffold-expo-app) — Expo & React Native Starter Template (`TypeScript` · `Expo` · `React Native` · `Biome`)**
+  Opinionated mobile application scaffold built for scalable cross-platform development with strict TypeScript conventions, modular folder structure, and modern linting/formatting tooling.
+
+* **[Monorepo Backoffice Example](https://github.com/bfukumori/monorepo-backoffice-example) — Monorepo Architecture Template (`TypeScript` · `Monorepo` · `Zod` · `Biome`)**
+  Reference monorepo template designed for modular backoffice systems, emphasizing clean architectural boundaries, shared validation schemas, and automated testing.
+
+---
+
+## Engineering Highlights, Templates & Projects
+
+* **[Tamago Labs](https://tamagolabs.com.br) — Founder & Lead Software Engineer**
+  Independent software engineering lab and game studio shipping scalable APIs, cross-platform mobile apps, SaaS platforms, and 2D games from architecture to production release.
+
+* **[GymUp](https://gymup.tamagolabs.com.br/) — Offline-First Mobile App (`React Native` · `Expo` · `SQLite` · `AI`)**
+  Architected and shipped a proprietary workout-tracking mobile app with SQLite local-first persistence, RevenueCat subscriptions, and AI-assisted workout generation.
+
+* **[Heartbeat Chronicles](https://apps.microsoft.com/detail/9PCNJ47LVN5B?hl=en-us&gl=BR&ocid=pdpshare) — Bilingual 2D Simulation Game (`Godot 4` · `GDScript`)**
+  Developed and published a 2D visual novel and life-sim game across itch.io and Microsoft Store, handling build pipelines, localization, and release packaging.
+
+---
+
+## Engineering Principles
+
+* **Type Safety & Validation:** Strict TypeScript across boundaries paired with runtime schema validation (`Zod`).
+* **Pragmatic Architecture:** SOLID, modular Clean Architecture, DRY, and KISS without unnecessary over-engineering.
+* **Reliability & Performance:** Automated unit/integration testing (`Vitest`), structured logging, non-blocking async I/O, and mobile render optimization.
+
+---
+
+## Connect & Links
+
+* **LinkedIn:** [linkedin.com/in/bfukumori](https://www.linkedin.com/in/bfukumori)
+* **Email:** [brunofukumori@gmail.com](mailto:brunofukumori@gmail.com)
